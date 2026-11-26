@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <style>
+    .hand { transform-origin: 70% 80%; animation: wave 2.2s ease-in-out infinite; }
+    @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-8deg); } 50% { transform: rotate(10deg); } }
+    @media (prefers-reduced-motion: reduce) { .hand { animation: none; } }
+  </style>
+  <text class="hand" x="32" y="50" text-anchor="middle" font-size="46" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif">👋</text>
+</svg>
