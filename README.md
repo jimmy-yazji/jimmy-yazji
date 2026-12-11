@@ -37,16 +37,3 @@
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
   <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
 </p>
-
-## 🎮 Beat my README
-
-You're ✕. Click any square: the README answers instantly as ◯, and it plays perfectly.
-The best you can get is a draw.
-
-<table>
-  <tr><td><a href="play/X___O____-0.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 1, column 1. Play here."></a></td><td><a href="play/_X__O____-1.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 1, column 2. Play here."></a></td><td><a href="play/__X_O____-2.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 1, column 3. Play here."></a></td></tr>
-  <tr><td><a href="play/___XO____-3.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 2, column 1. Play here."></a></td><td><a href="play/O___X____-4.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 2, column 2. Play here."></a></td><td><a href="play/____OX___-5.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 2, column 3. Play here."></a></td></tr>
-  <tr><td><a href="play/____O_X__-6.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 3, column 1. Play here."></a></td><td><a href="play/____O__X_-7.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 3, column 2. Play here."></a></td><td><a href="play/____O___X-8.md"><img src="assets/tiles/empty.svg" width="96" alt="Empty square, row 3, column 3. Play here."></a></td></tr>
-</table>
-
-<sub>No servers, no Actions: every possible game is already a page in this repo (376 of them), and each square is a link to the next one. <a href="tools/generate.py">How it works</a>.</sub>
